@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /brand/
+Allow: /shared/
+Allow: /ui/
+Allow: /ease/
+Allow: /tweak/

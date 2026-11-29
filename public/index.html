@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Satisium Assets CDN — assets.satisium.com</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f8f8;
+      --fg: #090809;
+      --muted: #666366;
+      --border: rgba(9, 8, 9, 0.12);
+      --accent: #f2470c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090809;
+        --fg: #f8f8f8;
+        --muted: #9b979b;
+        --border: rgba(248, 248, 248, 0.14);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      padding: 24px;
+    }
+    main {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 0.01em;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="dot" aria-hidden="true"></span>
+    <span>Satisium Assets CDN</span>
+    <span class="muted">— assets.satisium.com</span>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Agent scratch / tool directories
+.kilo/
+.qodo/
+.codex/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Banned raw source exports
+*.mov
+*.psd
+*.bmp
+*.tiff
+*.wav
