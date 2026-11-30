@@ -31,7 +31,7 @@ Never modify an existing media file in place (`Asset Guard` CI blocks it).
 - **Build command:** *(empty)*
 - **Build output directory:** `public`
 - **Preview deployments:** `None` (production `main` only)
-- **Custom domain DNS (Hostinger):** `CNAME` record `assets` -> `satisium-assets.pages.dev`
+- **Custom domain DNS (Cloudflare DNS):** `CNAME` record `assets` -> `satisium-assets.pages.dev` (Proxied)
 
 ## 4. Repo Size Governance (`1.5 GB` R2 Trigger & History Squash)
 
