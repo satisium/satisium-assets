@@ -27,11 +27,11 @@ Never modify an existing media file in place (`Asset Guard` CI blocks it).
 
 ## 3. Cloudflare Pages & DNS Setup
 
-- **Framework preset:** `None`
-- **Build command:** *(empty)*
-- **Build output directory:** `public`
+- **Deployment method:** GitHub Actions + Wrangler v4 Direct Upload (`.github/workflows/deploy.yml` calling `satisium/.github/.github/workflows/deploy-pages.yml@v1`). Uses `0/500` Cloudflare build quota; Cloudflare automatic branch deployments are disabled.
+- **Directory:** `public` (static upload, `run-build: false`, `pre-deploy-cmd: "node scripts/validate-assets.mjs"`)
 - **Preview deployments:** `None` (production `main` only)
-- **Custom domain DNS (Cloudflare DNS):** `CNAME` record `assets` -> `satisium-assets.pages.dev` (Proxied)
+- **Custom domain DNS (Cloudflare Free DNS):** `CNAME` record `assets` -> `satisium-assets.pages.dev` (Proxied)
+- **Mandatory `public/404.html` rule:** `public/404.html` must exist so Cloudflare Pages serves a real `404` status (with `noindex`) for missing or deleted assets instead of falling back to `index.html`.
 
 ## 4. Repo Size Governance (`1.5 GB` R2 Trigger & History Squash)
 

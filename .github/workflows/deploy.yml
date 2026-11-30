@@ -1,0 +1,26 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "public/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: write
+
+jobs:
+  deploy:
+    uses: satisium/.github/.github/workflows/deploy-pages.yml@v1
+    with:
+      project-name: "satisium-assets"
+      directory: "public"
+      branch: ${{ github.ref_name }}
+      run-build: false
+      pre-deploy-cmd: "node scripts/validate-assets.mjs"
+    secrets:
+      cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
