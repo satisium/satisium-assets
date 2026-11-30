@@ -23,7 +23,7 @@ const BANNED_EXTENSIONS = new Set([
 ]);
 const IMAGE_EXTENSIONS = new Set([".webp", ".avif", ".png", ".jpg", ".jpeg"]);
 const VIDEO_EXTENSIONS = new Set([".mp4", ".webm"]);
-const NON_MEDIA_BASENAMES = new Set(["_headers", "index.html", "robots.txt", ".gitkeep", "LICENSE.md"]);
+const NON_MEDIA_BASENAMES = new Set(["_headers", "404.html", "index.html", "robots.txt", ".gitkeep", "LICENSE.md"]);
 const NON_MEDIA_EXTENSIONS = new Set([".md", ".html", ".txt"]);
 const LFS_HEADER = "version https://git-lfs.github.com/spec/v1";
 
@@ -136,6 +136,7 @@ function main() {
   // 3. Required Cloudflare Pages & brand files
   const requiredFiles = [
     path.join(config.output_dir, "_headers"),
+    path.join(config.output_dir, "404.html"),
     path.join(config.output_dir, "index.html"),
     path.join(config.output_dir, "robots.txt"),
     path.join(config.output_dir, "brand", "LICENSE.md"),
