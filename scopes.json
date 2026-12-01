@@ -14,7 +14,6 @@
     "brand": { "license": "All Rights Reserved", "owner": "@satisium/core", "description": "Official Satisium logos, wordmarks, favicons, and trademarked marks." },
     "shared": { "license": "MIT", "owner": "@satisium/core", "description": "Cross-product reusable demo avatars, placeholders, textures, and audio." },
     "ui": { "license": "MIT", "owner": "@satisium/core", "description": "ui.satisium.com component, block, and template previews and in-demo assets." },
-    "ease": { "license": "MIT", "owner": "@satisium/core", "description": "ease.satisium.com OG cards, previews, and documentation media." },
-    "tweak": { "license": "MIT", "owner": "@satisium/core", "description": "tweak.satisium.com OG cards, previews, and documentation media." }
+    "ease": { "license": "MIT", "owner": "@satisium/core", "description": "ease.satisium.com OG cards, previews, and documentation media." }
   }
 }
