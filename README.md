@@ -12,7 +12,6 @@ Only `public/` is deployed to Cloudflare Pages. Root configuration, scripts, and
 | `shared` | MIT | `@satisium/core` | Cross-product demo avatars, placeholders, textures, audio |
 | `ui` | MIT | `@satisium/core` | `ui.satisium.com` previews and in-demo assets |
 | `ease` | MIT | `@satisium/core` | `ease.satisium.com` OG cards, previews, docs media |
-| `tweak` | MIT | `@satisium/core` | `tweak.satisium.com` OG cards, previews, docs media |
 
 Standard per-product subfolders: `og/`, `previews/`, `demos/`, `docs/`.
 
@@ -38,4 +37,4 @@ node scripts/validate-assets.mjs
 
 ## Licensing
 
-Repository scripts and media under `public/shared/`, `public/ui/`, `public/ease/`, and `public/tweak/` are MIT-licensed ([LICENSE](LICENSE)). Official brand marks under `public/brand/` are **All Rights Reserved** ([public/brand/LICENSE.md](public/brand/LICENSE.md)).
+Repository scripts and media under `public/shared/`, `public/ui/`, and `public/ease/` are MIT-licensed ([LICENSE](LICENSE)). Official brand marks under `public/brand/` are **All Rights Reserved** ([public/brand/LICENSE.md](public/brand/LICENSE.md)).
