@@ -24,7 +24,7 @@ SOFTWARE.
 
 TRADEMARK & BRAND CARVE-OUT:
 The MIT License above applies to repository scripts, documentation, and demo
-media under `public/shared/`, `public/ui/`, `public/ease/`, and `public/tweak/`.
+media under `public/shared/`, `public/ui/`, and `public/ease/`.
 It does NOT grant any rights to Satisium logos, wordmarks, orb icons, or
 trademarked brand assets under `public/brand/`, which remain All Rights
 Reserved as specified in `public/brand/LICENSE.md`.
