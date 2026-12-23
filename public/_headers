@@ -16,6 +16,15 @@
 /ease/*
   Cache-Control: public, max-age=31536000, immutable
 
+/sponsors/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/sponsors/manifest.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, s-maxage=300
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+
 /
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex, nofollow
