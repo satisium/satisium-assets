@@ -22,7 +22,6 @@
 /sponsors/manifest.json
   ! Cache-Control
   Cache-Control: public, max-age=300, s-maxage=300
-  Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
 
 /
